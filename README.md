@@ -1,29 +1,64 @@
-<h1 align="center">About Me</h1>
-<p align="left"> Hello! I am Mrugank Dake. I am a PhD student at NYU interested in understanding the functional relevance of distributed representations in the brain. </p>
-<p align="left"> I enjoy coding and data analysis and am excited to share with you the small but hopefully helpful projects and eager to learn new things from the community. </p>
+<h1 align="center">Hi, I'm Mrugank 👋</h1>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=mindemory&label=Profile%20views&color=0e75b6&style=flat" alt="mindemory" /> </p>
+<p align="center">
+  <b>Postdoctoral Researcher · Dartmouth College · Psychological & Brain Sciences</b><br>
+  <i>Understanding how the brain represents, coordinates, and stores information</i>
+</p>
 
-<p align="left"> <a href="https://twitter.com/the_memory_guy" target="blank"><img src="https://img.shields.io/twitter/follow/the_memory_guy?logo=twitter&style=for-the-badge" alt="the_memory_guy" /></a> </p>
+<p align="center">
+  <a href="https://mindemory.github.io" target="_blank"><img src="https://img.shields.io/badge/Website-mindemory.github.io-blue?style=flat-square&logo=google-chrome" /></a>
+  <a href="https://scholar.google.com/citations?user=N_zOV7cAAAAJ&hl=en" target="_blank"><img src="https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?style=flat-square&logo=google-scholar&logoColor=white" /></a>
+  <a href="https://twitter.com/the_memory_guy" target="_blank"><img src="https://img.shields.io/badge/Twitter-@the__memory__guy-1DA1F2?style=flat-square&logo=twitter&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/mrugankdake/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-mrugankdake-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:mrugank.dake@dartmouth.edu"><img src="https://img.shields.io/badge/Email-mrugank.dake@dartmouth.edu-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
+  <img src="https://komarev.com/ghpvc/?username=mindemory&label=Profile%20views&color=0e75b6&style=flat-square" alt="mindemory" />
+</p>
 
-<h3> I’m currently working on <b>Understanding the role of primary visual cortex in visual working memory</b> </h3>
-<img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=mindemory&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="mindemory" />
+---
 
-<!-- <p> &nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=mindemory&show_icons=true&locale=en&theme=tokyonight" alt="mindemory" /></p> -->
+### About Me
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=mindemory&theme=tokyonight" alt="mindemory" /></p>
+I'm a computational neuroscientist working at the intersection of systems neuroscience, dynamical systems, and machine learning. Currently a postdoc at **Dartmouth College** (Department of Psychological and Brain Sciences) with [Dr. John Murray](https://murraylab.org/), I work on dynamical systems approaches to neural data and build neural network models to better understand brain networks — including work on reinforcement learning, credit assignment, and attention in learning and generalization.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
-  <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> 
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> 
-  <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> 
-  <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> 
-  <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> 
+I completed my **PhD in Computational Cognitive Neuroscience** at **New York University** (May 2026) under [Dr. Clayton Curtis](https://www.clayspacelab.com/researchteam), where my dissertation focused on *The nature and role of distributed representation in Working Memory*. I used multimodal neuroimaging (MEG, EEG, fMRI, ECoG) and causal stimulation (TMS) to study how the brain maintains and coordinates memories.
 
-  <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> 
-    <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> 
-  
-  <!-- <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> 
-    <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p> -->
+In Summer 2025, I interned as a **Product Data Science Intern at Meta Reality Labs**, working on hand-tracking and VR interaction analysis.
 
+---
+
+### 🔬 Research Highlights
+
+**Publications**
+
+- **Dake M.**, Dandekar S., Curtis C. E. — *Neural synchrony between prefrontal and visual cortex supports visual working memory* · [bioRxiv 2026](https://www.biorxiv.org/content/10.64898/2026.06.05.730488v1)
+- **Dake M.**, Curtis C. E. — *Perturbing human V1 degrades the fidelity of visual working memory* · [Nature Communications 2025](https://www.nature.com/articles/s41467-025-57882-8) · [Press](https://www.futurity.org/working-memory-3283812/)
+
+**Selected Awards**
+- 🏆 SfN Trainee Professional Development Award (2025)
+- 🏆 NYU Dean's Award for Research Communication Excellence (2025)
+- 🎓 MacCracken Doctoral Fellowship, NYU (2021–2026)
+
+---
+
+### 🛠️ Technical Toolkit
+
+**Languages & Dev**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
+
+**Data Science & ML**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+
+**Neuroscience**
+
+`fMRI` `EEG` `MEG` `ECoG` `TMS` `MNE-Python` `Fieldtrip` `SimNIBS` `Psychtoolbox`
+
+---
