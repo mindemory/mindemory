@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://mindemory.github.io" target="_blank"><img src="https://img.shields.io/badge/Website-mindemory.github.io-blue?style=flat-square&logo=google-chrome" /></a>
+  <a href="https://www.mindemory.io" target="_blank"><img src="https://img.shields.io/badge/Website-mindemory.io-blue?style=flat-square&logo=google-chrome" /></a>
   <a href="https://scholar.google.com/citations?user=N_zOV7cAAAAJ&hl=en" target="_blank"><img src="https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?style=flat-square&logo=google-scholar&logoColor=white" /></a>
   <a href="https://twitter.com/the_memory_guy" target="_blank"><img src="https://img.shields.io/badge/Twitter-@the__memory__guy-1DA1F2?style=flat-square&logo=twitter&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/mrugankdake/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-mrugankdake-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
@@ -23,6 +23,15 @@ I'm a computational neuroscientist working at the intersection of systems neuros
 I completed my **PhD in Computational Cognitive Neuroscience** at **New York University** (May 2026) under [Dr. Clayton Curtis](https://www.clayspacelab.com/researchteam), where my dissertation focused on *The nature and role of distributed representation in Working Memory*. I used multimodal neuroimaging (MEG, EEG, fMRI, ECoG) and causal stimulation (TMS) to study how the brain maintains and coordinates memories.
 
 In Summer 2025, I interned as a **Product Data Science Intern at Meta Reality Labs**, working on hand-tracking and VR interaction analysis.
+
+---
+
+### 🧰 Building
+
+- **[Proxenos](https://github.com/mindemory/proxenos)**: a free, open-source agent that keeps your own records private on your computer and drafts the next step for you (the emails, the forms, the follow-ups, the call on hold). Built first for people getting through the health care system. [mindemory.io/proxenos](https://www.mindemory.io/proxenos)
+- **[Alexandria](https://www.alexandriasocial.net/)**: a social network for academics, centered on bibliographies: a library that serves you without distraction.
+
+[![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/mindemory/badge.svg)](https://hub.xerj.org/contributors/mindemory)
 
 ---
 
