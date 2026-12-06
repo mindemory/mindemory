@@ -28,7 +28,7 @@ In Summer 2025, I interned as a **Product Data Science Intern at Meta Reality La
 
 ### 🧰 Building
 
-- **[Alexαndria](https://www.alexandriasocial.net/)**: a social network for academics, centered on bibliographies: a library that serves you without distraction.
+- **[Alexαndria](https://www.alexandriasocial.net/)**: bring your reference library and get back a map of your field, new papers picked from what you actually read, and the researchers who read most like you.
 
 ---
 
