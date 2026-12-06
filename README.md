@@ -28,10 +28,7 @@ In Summer 2025, I interned as a **Product Data Science Intern at Meta Reality La
 
 ### 🧰 Building
 
-- **[Proxenos](https://github.com/mindemory/proxenos)**: a free, open-source agent that keeps your own records private on your computer and drafts the next step for you (the emails, the forms, the follow-ups, the call on hold). Built first for people getting through the health care system. [mindemory.io/proxenos](https://www.mindemory.io/proxenos)
 - **[Alexandria](https://www.alexandriasocial.net/)**: a social network for academics, centered on bibliographies: a library that serves you without distraction.
-
-[![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/mindemory/badge.svg)](https://hub.xerj.org/contributors/mindemory)
 
 ---
 
