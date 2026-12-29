@@ -29,9 +29,6 @@ In Summer 2025, I interned as a **Product Data Science Intern at Meta Reality La
 ### 🧰 Building
 
 - **[Alexαndria](https://www.alexandriasocial.net/)**: connect your reference library or follow a few journals, and it finds new papers close to your work, along with people who read similar papers, reading groups, conferences and jobs in your field.
-- **[Is the Game of Life special?](https://www.mindemory.io/game_of_life/)**: a playable Game of Life and four experiments on what makes Conway's rule stand out · [Code](https://github.com/mindemory/game_of_life)
-- **[MCN Alumni Network](https://www.mindemory.io/projects/mcn-network.html)**: an interactive 2D and 3D graph of everyone who has passed through the Methods in Computational Neuroscience course at MBL.
-- **[Notion Paperpile Integration](https://github.com/mindemory/notion_paperpile)**: turns a Paperpile library into a Notion reading list, and [maps it by topic](https://www.mindemory.io/projects/library-map.html).
 
 ---
 
