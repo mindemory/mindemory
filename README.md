@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Mrugank 👋</h1>
 
 <p align="center">
-  <b>Postdoctoral Researcher · Dartmouth College · Psychological & Brain Sciences</b><br>
+  <b>Founder, <a href="https://www.alexandriasocial.net/">Alexαndria</a> · Postdoctoral Researcher, Dartmouth College</b><br>
   <i>Understanding how the brain represents, coordinates, and stores information</i>
 </p>
 
@@ -18,7 +18,7 @@
 
 ### About Me
 
-I'm a computational neuroscientist working at the intersection of systems neuroscience, dynamical systems, and machine learning. Currently a postdoc at **Dartmouth College** (Department of Psychological and Brain Sciences) with [Dr. John Murray](https://murraylab.org/), I work on dynamical systems approaches to neural data and build neural network models to better understand brain networks — including work on reinforcement learning, credit assignment, and attention in learning and generalization.
+I'm the founder of [Alexαndria](https://www.alexandriasocial.net/), a free home for researchers built around papers, and a computational neuroscientist working at the intersection of systems neuroscience, dynamical systems, and machine learning. I'm currently a postdoc at **Dartmouth College** (Department of Psychological and Brain Sciences) with [Dr. John Murray](https://murraylab.org/), where I work on dynamical systems approaches to neural data and build neural network models to better understand brain networks — including work on reinforcement learning, credit assignment, and attention in learning and generalization.
 
 I completed my **PhD in Computational Cognitive Neuroscience** at **New York University** (May 2026) under [Dr. Clayton Curtis](https://www.clayspacelab.com/researchteam), where my dissertation focused on *The nature and role of distributed representation in Working Memory*. I used multimodal neuroimaging (MEG, EEG, fMRI, ECoG) and causal stimulation (TMS) to study how the brain maintains and coordinates memories.
 
@@ -28,7 +28,10 @@ In Summer 2025, I interned as a **Product Data Science Intern at Meta Reality La
 
 ### 🧰 Building
 
-- **[Alexαndria](https://www.alexandriasocial.net/)**: bring your reference library and get back a map of your field, new papers picked from what you actually read, and the researchers who read most like you.
+- **[Alexαndria](https://www.alexandriasocial.net/)**: connect your reference library or follow a few journals, and it finds new papers close to your work, along with people who read similar papers, reading groups, conferences and jobs in your field.
+- **[Is the Game of Life special?](https://www.mindemory.io/game_of_life/)**: a playable Game of Life and four experiments on what makes Conway's rule stand out · [Code](https://github.com/mindemory/game_of_life)
+- **[MCN Alumni Network](https://www.mindemory.io/projects/mcn-network.html)**: an interactive 2D and 3D graph of everyone who has passed through the Methods in Computational Neuroscience course at MBL.
+- **[Notion Paperpile Integration](https://github.com/mindemory/notion_paperpile)**: turns a Paperpile library into a Notion reading list, and [maps it by topic](https://www.mindemory.io/projects/library-map.html).
 
 ---
 
@@ -36,7 +39,7 @@ In Summer 2025, I interned as a **Product Data Science Intern at Meta Reality La
 
 **Publications**
 
-- **Dake M.**, Dandekar S., Curtis C. E. — *Neural synchrony between prefrontal and visual cortex supports visual working memory* · [bioRxiv 2026](https://www.biorxiv.org/content/10.64898/2026.06.05.730488v1)
+- **Dake M.**, Dandekar S., Curtis C. E. — *Delay-period beta-band activity in human visual cortex carries the content of spatial working memory* · [bioRxiv 2026](https://www.biorxiv.org/content/10.64898/2026.06.05.730488v2) · Under review, Journal of Neurophysiology
 - **Dake M.**, Curtis C. E. — *Perturbing human V1 degrades the fidelity of visual working memory* · [Nature Communications 2025](https://www.nature.com/articles/s41467-025-57882-8) · [Press](https://www.futurity.org/working-memory-3283812/)
 
 **Selected Awards**
@@ -59,6 +62,7 @@ In Summer 2025, I interned as a **Product Data Science Intern at Meta Reality La
 
 **Data Science & ML**
 
+![JAX](https://img.shields.io/badge/JAX-5E97F6?style=flat-square)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
